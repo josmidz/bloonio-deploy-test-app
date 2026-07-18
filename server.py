@@ -11,7 +11,7 @@ PORT = int(os.environ["PORT"])
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         body = (
-            "hello from bloonio-deploy-test-app V3 (production) | "
+            "hello from bloonio-deploy-test-app V4 (full-cycle demo) | "
             f"greeting={os.environ.get('GREETING', 'none')} | "
             f"note={os.environ.get('NOTE', 'none')}\n"
         ).encode()
